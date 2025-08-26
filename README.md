@@ -1,8 +1,5 @@
 # The game of set
 
-Team Members: 
-Irene Gallini, Caeli Rieger, Shahd Zahaykeh
-
 Project description:
 To run the game, users must have Java 17 or Java 21 installed, as well as the KiltGraphics library, which is used to render the graphical interface. Once the project files are downloaded and compiled, running the GameOfSet class will open a window displaying the game board. The user can then begin interacting with the cards by clicking to select them and form potential sets. 
 
